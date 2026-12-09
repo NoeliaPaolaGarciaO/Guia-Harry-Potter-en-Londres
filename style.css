@@ -384,3 +384,24 @@ footer p {
     animation: none;
   }
 }
+
+/* Estilos para la sección En 30 segundos */
+.resumen ul {
+  list-style-position: inside;
+  padding-left: 0;
+  text-align: center;
+}
+
+.resumen li {
+  margin-bottom: 0.5rem;
+}
+
+.resumen a {
+  color: #f4d06f; /* Dorado claro para que contraste sobre el fondo oscuro */
+  text-decoration: underline;
+  font-weight: 600;
+}
+
+.resumen a:hover {
+  color: #ffffff;
+}
